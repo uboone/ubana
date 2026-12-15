@@ -248,11 +248,11 @@ fwdir	product_dir	scripts
 #
 ####################################
 product		version		qual	flags		<table_format=2>
-larana		v11_00_02	-
-larpandora	v11_01_00	-
-ubraw		v11_01_00	-
-ubreco		v11_02_00	-
-ubcv            v11_02_00	-
+larana		v11_00_03	-
+larpandora	v11_01_01	-
+ubraw		v11_02_01	-
+ubreco		v11_02_01	-
+ubcv            v11_02_01	-
 cetmodules	v3_24_01	-	only_for_build
 end_product_list
 ####################################
